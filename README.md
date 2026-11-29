@@ -6,6 +6,7 @@ Repository: https://github.com/Jake23461/CT4101-Powerlifting
 Report: reports/report.pdf
 
 Video:(https://nuigalwayie-my.sharepoint.com/:v:/g/personal/j_hanrahan7_universityofgalway_ie/IQBNcIMTHIKNRpUaLdu6JfkzAW6PWAhNIz1zgSV95fHK6Og?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ocv3Io)
+reports/figures/calibration.png . The image shown in the video is slightly cut off. Here is full image
 
 ## Results
 
